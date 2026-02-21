@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #020202;
+  overflow-x: hidden;
+}
+
+/* Custom glow for the A.E.G.I.S. logo */
+.logo-glow {
+  filter: drop-shadow(0 0 15px rgba(250, 204, 21, 0.4));
+}
